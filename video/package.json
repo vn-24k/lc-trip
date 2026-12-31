@@ -1,0 +1,24 @@
+{
+  "name": "lc-trip-vinheta",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Composição Remotion editável da vinheta LC_Trip",
+  "scripts": {
+    "studio": "remotion studio src/entry.ts",
+    "bundle": "remotion bundle src/entry.ts",
+    "render": "remotion render src/entry.ts LCTrip out/LCTrip-vinheta.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.553",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.553"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "6.0.3"
+  },
+  "overrides": {
+    "ws": "8.23.4"
+  }
+}
