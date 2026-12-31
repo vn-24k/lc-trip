@@ -1,0 +1,20 @@
+name: Renderizar vinheta LC Trip
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm install --no-save remotion@4.0.541 @remotion/cli@4.0.541
+      - run: npx remotion render video/index.jsx LCTrip LCTrip.mp4 --public-dir=public --concurrency=2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vinheta-lc-trip
+          path: LCTrip.mp4
