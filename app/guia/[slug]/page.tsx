@@ -2,10 +2,11 @@ import {lugares,nomes} from '../../catalogo'
 import {Header,Footer,Orcamento} from '../../comum'
 import {notFound} from 'next/navigation'
 import {CalendarDays,Lightbulb,MapPin} from 'lucide-react'
+import type {Metadata} from 'next'
 export function generateStaticParams(){return lugares.map(({slug})=>({slug}))}
-async function get(params){const {slug}=await params;const d=lugares.find(d=>d.slug===slug);if(!d)notFound();return d}
-export async function generateMetadata({params}){const d=await get(params);return {title:d.nome+' — roteiro de '+d.roteiro.length+' dias',description:d.dica}}
-export default async function Guia({params}){
+async function get(params:Promise<{slug:string}>){const {slug}=await params;const d=lugares.find(d=>d.slug===slug);if(!d)notFound();return d}
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const d=await get(params);return {title:d.nome+' — roteiro de '+d.roteiro.length+' dias',description:d.dica}}
+export default async function Guia({params}:{params:Promise<{slug:string}>}){
 const d=await get(params)
 return <><Header nomes={nomes} atual={d.nome}/><main>
 <section className="capa">{d.foto&&<img className="fundo" src={d.foto} alt=""/>}<div className="wrap"><a href="/#destinos">Destinos</a> / {d.regiao}<h1>{d.nome}</h1><p>{d.uf} · {d.tipo} · {d.roteiro.length} dias</p></div></section>

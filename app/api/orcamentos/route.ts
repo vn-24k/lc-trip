@@ -1,13 +1,14 @@
 import {randomUUID} from 'node:crypto'
 import destinos from '../../../destinos.json'
 export const runtime = 'nodejs'
-export async function POST(request) {
-  let body
+const valid=(value:unknown,min:number,max:number):value is string=>typeof value==='string'&&value.trim().length>=min&&value.trim().length<=max
+export async function POST(request:Request) {
+  let body:unknown
   try { body = await request.json() } catch { return Response.json({ok:false,erro:'Pedido inválido.'},{status:400}) }
   if (!body || typeof body !== 'object' || Array.isArray(body)) return Response.json({ok:false,erro:'Pedido inválido.'},{status:400})
-  const {nome,contato,destino,origem,pessoas,periodo,mensagem='',consentimento}=body
-  const valid=(v,min,max)=>typeof v==='string' && v.trim().length>=min && v.trim().length<=max
-  if(!valid(nome,2,80)||!valid(contato,5,120)||!valid(origem,2,80)||!valid(periodo,2,80)||!valid(mensagem,0,800)||!Number.isInteger(pessoas)||pessoas<1||pessoas>99||consentimento!==true||!destinos.some(d=>d.nome===destino)) return Response.json({ok:false,erro:'Confira os dados e tente novamente.'},{status:400})
+  const {nome,contato,destino,origem,pessoas,periodo,mensagem:mensagemRaw,consentimento}=body as Record<string,unknown>
+  const mensagem=mensagemRaw===undefined?'':mensagemRaw
+  if(!valid(nome,2,80)||!valid(contato,5,120)||!valid(origem,2,80)||!valid(periodo,2,80)||!valid(mensagem,0,800)||typeof pessoas!=='number'||!Number.isInteger(pessoas)||pessoas<1||pessoas>99||consentimento!==true||typeof destino!=='string'||!destinos.some(d=>d.nome===destino)) return Response.json({ok:false,erro:'Confira os dados e tente novamente.'},{status:400})
   if(!process.env.SUPABASE_URL || !process.env.SUPABASE_SERVICE_KEY) return Response.json({ok:false,erro:'O serviço de orçamento está temporariamente indisponível.'},{status:503})
   const protocolo=randomUUID()
   try {

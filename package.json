@@ -1,1 +1,29 @@
-{"name":"lc-trip","version":"1.0.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"@fontsource-variable/fraunces":"^5.2.0","@fontsource-variable/manrope":"^5.2.0","lucide-react":"^0.562.0","next":"15.5.31","postgres":"^3.4.12","react":"^19.2.0","react-dom":"^19.2.0"}}
+{
+  "name": "lc-trip",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.2.0",
+    "@fontsource-variable/manrope": "^5.2.0",
+    "lucide-react": "^0.562.0",
+    "next": "15.5.31",
+    "postgres": "^3.4.12",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "postcss": "^8.5.23"
+  }
+}
