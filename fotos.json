@@ -138,10 +138,10 @@
   {
     "nome": "Itacaré",
     "src": "/fotos/itacare.jpg",
-    "credito": "MTur Destinos",
+    "credito": "Márcio Filho / MTur Destinos",
     "licenca": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:MARCIO_FILHO_ITACARE_CIDADE_ITACARE_BAHIA_(40933336562).jpg",
-    "licencaUrl": ""
+    "licencaUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   {
     "nome": "Fernando de Noronha",
@@ -162,10 +162,10 @@
   {
     "nome": "Chapada dos Veadeiros",
     "src": "/fotos/chapada-dos-veadeiros.jpg",
-    "credito": "MTur Destinos",
+    "credito": "Augusto Miranda / MTur Destinos",
     "licenca": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:Chapada_Veadeiros,_Alto_Paraiso_GO_-_40252529604.jpg",
-    "licencaUrl": ""
+    "licencaUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   {
     "nome": "Chapada Diamantina",
@@ -226,10 +226,10 @@
   {
     "nome": "Bento Gonçalves",
     "src": "/fotos/bento-goncalves.jpg",
-    "credito": "MTur Destinos",
+    "credito": "Renato Soares / MTur Destinos",
     "licenca": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:Renato_Soares_Passeios_e_experiencias_nas_Viniculas_Bento_Goncalves_RS_(40062059665).jpg",
-    "licencaUrl": ""
+    "licencaUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   {
     "nome": "Campos do Jordão",
@@ -245,7 +245,7 @@
     "credito": "Wilfredo Rodríguez (Wilfredor)",
     "licenca": "CC0",
     "url": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_Quitandinha,_Petropolis.jpg",
-    "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   {
     "nome": "Teresópolis",
@@ -357,7 +357,7 @@
     "credito": "Fulviusbsas",
     "licenca": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:IlhaGrande-LopesMendes1.jpg",
-    "licencaUrl": ""
+    "licencaUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   {
     "nome": "Angra dos Reis",
@@ -373,15 +373,15 @@
     "credito": "Wilfredo Rodríguez (Wilfredor)",
     "licenca": "CC0",
     "url": "https://commons.wikimedia.org/wiki/File:Olinda_Cathedral_seen_from_the_Alto_da_S%C3%A9,_Pernambuco.jpg",
-    "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   {
     "nome": "Bombinhas",
     "src": "/fotos/bombinhas.jpg",
-    "credito": "MTur Destinos",
+    "credito": "Renato Soares / MTur Destinos",
     "licenca": "Public domain",
     "url": "https://commons.wikimedia.org/wiki/File:Renato_Soares_Praia_de_Bombinhas_Bombinhas_SC_(39151782420).jpg",
-    "licencaUrl": ""
+    "licencaUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
   },
   {
     "nome": "Beach Park",
@@ -453,6 +453,6 @@
     "credito": "Marcos Elias de Oliveira Júnior",
     "licenca": "CC0",
     "url": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Pessoa,_capital_da_Para%C3%ADba,_Brasil.jpg",
-    "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
   }
 ]

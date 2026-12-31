@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "catalog-check": "python3 scripts/validar_catalogo.py"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.2.0",
