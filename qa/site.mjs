@@ -22,7 +22,7 @@ for(const width of [1440,390,320]){
  await page.waitForURL('**/guia/capitolio')
  await page.waitForLoadState('networkidle')
  await page.screenshot({path:width+'-guia.jpg'})
- await page.locator('aside .cta').click()
+ await page.getByRole('button',{name:'Consultar viagem'}).click()
  assert.equal(await page.locator('dialog[open] select').inputValue(),'Capitólio')
  await page.keyboard.press('Escape')
  await page.goto(url+'/#favoritos',{waitUntil:'networkidle'})
