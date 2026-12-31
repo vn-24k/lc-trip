@@ -1,0 +1,7 @@
+node_modules
+.next
+.vercel
+.env*
+.21st
+*.db*
+*.sqlite*

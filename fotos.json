@@ -1,0 +1,458 @@
+[
+  {
+    "nome": "Arraial do Cabo",
+    "src": "/fotos/arraial-do-cabo.jpg",
+    "credito": "Leonardo Shinagawa",
+    "licenca": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Praia_do_Forno_-_Arraial.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "nome": "Lençóis Maranhenses",
+    "src": "/fotos/lencois-maranhenses.jpg",
+    "credito": "Julius Dadalti",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Len%C3%A7%C3%B3is_Maranhenses_2018.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Rio de Janeiro",
+    "src": "/fotos/rio-de-janeiro.jpg",
+    "credito": "Rafael Rabello de Barros",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Gramado",
+    "src": "/fotos/gramado.jpg",
+    "credito": "Felipe Valduga from Porto Alegre, Brazil",
+    "licenca": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Centro_de_Gramado_at_night_(24884860720).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "nome": "Foz do Iguaçu",
+    "src": "/fotos/foz-do-iguacu.jpg",
+    "credito": "Mariordo (Mario Roberto Durán Ortiz)",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Cabo Frio",
+    "src": "/fotos/cabo-frio.jpg",
+    "credito": "Benjamin Thompson from Orlando, FL, USA",
+    "licenca": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cabo_Frio_(344068854).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "nome": "Beto Carrero World",
+    "src": "/fotos/beto-carrero-world.jpg",
+    "credito": "Bárbara Bernardes",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Novo_Castelo_BCW.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Búzios",
+    "src": "/fotos/buzios.jpg",
+    "credito": "Mariordo Mario Roberto Duran Ortiz",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Buzios_11_2006_03.JPG",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Paraty",
+    "src": "/fotos/paraty.jpg",
+    "credito": "Ministério da Cultura",
+    "licenca": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Museu_de_Arte_Sacra_de_Paraty_01.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "nome": "Ubatuba",
+    "src": "/fotos/ubatuba.jpg",
+    "credito": "Joalpe",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20230725_084402.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Ilhabela",
+    "src": "/fotos/ilhabela.jpg",
+    "credito": "Lucas Lima 91",
+    "licenca": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunset_View_-_Ilhabela.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "nome": "Florianópolis",
+    "src": "/fotos/florianopolis.jpg",
+    "credito": "oscar fava",
+    "licenca": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Morro_da_Cruz,_Florian%C3%B3polis_-_SC,_Brazil_-_panoramio_(cropped).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "nome": "Porto de Galinhas",
+    "src": "/fotos/porto-de-galinhas.jpg",
+    "credito": "Cleferson Comarela",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Porto_de_Galinhas-003.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Maragogi",
+    "src": "/fotos/maragogi.jpg",
+    "credito": "Tiago Leite",
+    "licenca": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Maragogi_Alagoas_Brasil.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "nome": "Praia dos Carneiros",
+    "src": "/fotos/praia-dos-carneiros.jpg",
+    "credito": "edmarpazfotografias",
+    "licenca": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%C3%81rea_de_Prote%C3%A7%C3%A3o_Ambiental_Costa_dos_Corais_(Recifes_de_corais_na_praia_dos_carneiros,_Pernambuco).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  {
+    "nome": "Pipa",
+    "src": "/fotos/pipa.jpg",
+    "credito": "Bjørn Christian Tørrissen",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:PipaBeachView.JPG",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Jericoacoara",
+    "src": "/fotos/jericoacoara.jpg",
+    "credito": "Anderps",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Anderps_067.JPG",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Itacaré",
+    "src": "/fotos/itacare.jpg",
+    "credito": "MTur Destinos",
+    "licenca": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:MARCIO_FILHO_ITACARE_CIDADE_ITACARE_BAHIA_(40933336562).jpg",
+    "licencaUrl": ""
+  },
+  {
+    "nome": "Fernando de Noronha",
+    "src": "/fotos/fernando-de-noronha.jpg",
+    "credito": "Eduardo Muruci",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:EDUARDO_MURUCI_-_BAIA_DOS_PORCOS-(recorte).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Bonito",
+    "src": "/fotos/bonito.jpg",
+    "credito": "Caio Vilela",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Abismo_Anhumas,_Bonito,_MS.JPG",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Chapada dos Veadeiros",
+    "src": "/fotos/chapada-dos-veadeiros.jpg",
+    "credito": "MTur Destinos",
+    "licenca": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Chapada_Veadeiros,_Alto_Paraiso_GO_-_40252529604.jpg",
+    "licencaUrl": ""
+  },
+  {
+    "nome": "Chapada Diamantina",
+    "src": "/fotos/chapada-diamantina.jpg",
+    "credito": "Rafael Cristo Watanabe",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Chapada_Diamantina_Rafael_Cristo_Watanabe_04.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Chapada dos Guimarães",
+    "src": "/fotos/chapada-dos-guimaraes.jpg",
+    "credito": "Chostakovis",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Crista_de_Galo.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Jalapão",
+    "src": "/fotos/jalapao.jpg",
+    "credito": "Gabriel Castaldini",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Terras_Altas_do_Brasil.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Serra da Canastra",
+    "src": "/fotos/serra-da-canastra.jpg",
+    "credito": "Fabianni Luiz Ribeiro",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Serra_da_Canastra_MG.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Pantanal",
+    "src": "/fotos/pantanal.jpg",
+    "credito": "Ale Bertassoni",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:As_montanhas_da_plan%C3%ADcie.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Amazônia",
+    "src": "/fotos/amazonia.jpg",
+    "credito": "Neil Palmer/CIAT",
+    "licenca": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Amazon_CIAT_(5).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "nome": "Canela",
+    "src": "/fotos/canela.jpg",
+    "credito": "Mundo a Vapor",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fachada_do_Mundo_a_Vapor.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Bento Gonçalves",
+    "src": "/fotos/bento-goncalves.jpg",
+    "credito": "MTur Destinos",
+    "licenca": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Renato_Soares_Passeios_e_experiencias_nas_Viniculas_Bento_Goncalves_RS_(40062059665).jpg",
+    "licencaUrl": ""
+  },
+  {
+    "nome": "Campos do Jordão",
+    "src": "/fotos/campos-do-jordao.jpg",
+    "credito": "Governo do Estado de São Paulo",
+    "licenca": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vista_%C3%A1rea_da_Vila_Capivari,_Campos_do_Jord%C3%A3o_(cropped).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "nome": "Petrópolis",
+    "src": "/fotos/petropolis.jpg",
+    "credito": "Wilfredo Rodríguez (Wilfredor)",
+    "licenca": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_Quitandinha,_Petropolis.jpg",
+    "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "nome": "Teresópolis",
+    "src": "/fotos/teresopolis.jpg",
+    "credito": "Matheus R. Camacho",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Teres%C3%B3polis_vista_parcial_do_Centro.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Urubici",
+    "src": "/fotos/urubici.jpg",
+    "credito": "Scheridon",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Urubici.JPG",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Olímpia",
+    "src": "/fotos/olimpia.jpg",
+    "credito": "Prefeitura de Olímpia",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ol%C3%ADmpia_do_Alto.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Caldas Novas",
+    "src": "/fotos/caldas-novas.jpg",
+    "credito": "Eric Gandolph",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Caldas_Novas.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Rio Quente",
+    "src": "/fotos/rio-quente.jpg",
+    "credito": "55953988@N00",
+    "licenca": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hot_Park_1.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "nome": "Salvador",
+    "src": "/fotos/salvador.jpg",
+    "credito": "Fotos Gov/Ba",
+    "licenca": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Salvador_BA_(cropped)_2.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "nome": "Recife",
+    "src": "/fotos/recife.jpg",
+    "credito": "Portal da Copa/ME",
+    "licenca": "CC BY 3.0 br",
+    "url": "https://commons.wikimedia.org/wiki/File:Antonio_Vaz_island_-_Recife,_Pernambuco,_Brazil_(cropped).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en"
+  },
+  {
+    "nome": "Ouro Preto",
+    "src": "/fotos/ouro-preto.jpg",
+    "credito": "Rosino",
+    "licenca": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ouro_Preto,_Brazil,_2011_(cropped).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "nome": "Tiradentes",
+    "src": "/fotos/tiradentes.jpg",
+    "credito": "Marinelson Almeida - Traveling through Brazil from Niteroi, Brasil",
+    "licenca": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tiradentes_-_Minas_Gerais_-_Brasil._(15463465202).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  {
+    "nome": "São Luís",
+    "src": "/fotos/sao-luis.jpg",
+    "credito": "Lechenet.com",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Lu%C3%ADs_A%C3%A9rea_(cropped).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Belém",
+    "src": "/fotos/belem.jpg",
+    "credito": "Burn86",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:L1010748-L1010765_copie_(cropped).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Manaus",
+    "src": "/fotos/manaus.jpg",
+    "credito": "Arne Müseler",
+    "licenca": "CC BY-SA 3.0 de",
+    "url": "https://commons.wikimedia.org/wiki/File:Manaus_amazonas.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "nome": "São Paulo",
+    "src": "/fotos/sao-paulo.jpg",
+    "credito": "ProtoplasmaKid",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Ilha Grande",
+    "src": "/fotos/ilha-grande.jpg",
+    "credito": "Fulviusbsas",
+    "licenca": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:IlhaGrande-LopesMendes1.jpg",
+    "licencaUrl": ""
+  },
+  {
+    "nome": "Angra dos Reis",
+    "src": "/fotos/angra-dos-reis.jpg",
+    "credito": "Ana Carolina no Nascimento Guimarães",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Beleza_da_Lagoa_Azul.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Olinda",
+    "src": "/fotos/olinda.jpg",
+    "credito": "Wilfredo Rodríguez (Wilfredor)",
+    "licenca": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Olinda_Cathedral_seen_from_the_Alto_da_S%C3%A9,_Pernambuco.jpg",
+    "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  {
+    "nome": "Bombinhas",
+    "src": "/fotos/bombinhas.jpg",
+    "credito": "MTur Destinos",
+    "licenca": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Renato_Soares_Praia_de_Bombinhas_Bombinhas_SC_(39151782420).jpg",
+    "licencaUrl": ""
+  },
+  {
+    "nome": "Beach Park",
+    "src": "/fotos/beach-park.jpg",
+    "credito": "Nadzieja",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Beech_Park_Overview.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Capitólio",
+    "src": "/fotos/canion-capitolio.jpg",
+    "credito": "João Paulo Domingos Terrazam",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Canyon_no_Lago_de_Furnas.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Monte Verde",
+    "src": "/fotos/monte-verde.jpg",
+    "credito": "Msadp06",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Monte_Verde_02.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Brasília",
+    "src": "/fotos/brasilia.jpg",
+    "credito": "Arturdiasr",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Planalto_Central_(cropped).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Fortaleza",
+    "src": "/fotos/fortaleza.jpg",
+    "credito": "ME/Portal da Copa",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fortaleza,_Brazil_(4)_(cropped).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "Maceió",
+    "src": "/fotos/maceio.jpg",
+    "credito": "Original: André Lage Freitas Derivative work: Wilfredor Derivative work: Aristeas",
+    "licenca": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ponta_Verde_Lighthouse_landscape_-_Macei%C3%B3,_Brazil_(edited).jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "nome": "Curitiba",
+    "src": "/fotos/curitiba.jpg",
+    "credito": "Vitor Hirota",
+    "licenca": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tangu%C3%A1_Curitiba.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  {
+    "nome": "Alter do Chão",
+    "src": "/fotos/alter-do-chao.jpg",
+    "credito": "idobi",
+    "licenca": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Alter_do_Ch%C3%A3o_486a.jpg",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "nome": "João Pessoa",
+    "src": "/fotos/joao-pessoa.jpg",
+    "credito": "Marcos Elias de Oliveira Júnior",
+    "licenca": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Pessoa,_capital_da_Para%C3%ADba,_Brasil.jpg",
+    "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  }
+]

@@ -1,0 +1,26 @@
+name: Conferir LC Trip
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run build
+      - run: npm install --no-save playwright
+      - run: npx playwright install chromium
+      - run: |
+          npm start > /tmp/server.log 2>&1 &
+          curl --retry 10 --retry-delay 2 --retry-connrefused -fsS localhost:3000 -o /dev/null
+          node qa/site.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: telas
+          path: "*.jpg"

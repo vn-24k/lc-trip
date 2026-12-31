@@ -1,0 +1,1038 @@
+[
+  {
+    "nome": "Arraial do Cabo",
+    "uf": "RJ",
+    "regiao": "Sudeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Prainhas do Pontal do Atalaia",
+      "Praia do Forno",
+      "Praia Grande"
+    ],
+    "dica": "Saia cedo para as Prainhas. Se o mar estiver agitado, troque o barco pela trilha da Praia do Forno.",
+    "epoca": "De abril a junho, fora dos feriados, para pegar as praias mais tranquilas.",
+    "roteiro": [
+      "Saia da Praia dos Anjos pela trilha até a Praia do Forno e termine com o pôr do sol na Praia Grande.",
+      "Reserve a manhã para as Prainhas do Pontal do Atalaia e a tarde para o mirante do Pontal."
+    ],
+    "fonte": "https://www.turismo.rj.gov.br/cidades/arraial-do-cabo/"
+  },
+  {
+    "nome": "Cabo Frio",
+    "uf": "RJ",
+    "regiao": "Sudeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Praia do Forte",
+      "Bairro da Passagem",
+      "Ilha do Japonês"
+    ],
+    "dica": "Consulte a maré antes de ir à Ilha do Japonês e prefira a travessia de barco.",
+    "epoca": "Março a maio, quando o movimento do verão diminui.",
+    "roteiro": [
+      "Caminhe pela Praia do Forte até o Forte São Mateus e jante na Passagem.",
+      "Atravesse para a Ilha do Japonês e, na volta, explore o canal do Itajuru."
+    ],
+    "fonte": "https://www.turismo.rj.gov.br/cidades/cabo-frio/"
+  },
+  {
+    "nome": "Beto Carrero World",
+    "uf": "SC",
+    "regiao": "Sul",
+    "tipo": "Família",
+    "atracoes": [
+      "FireWhip",
+      "Hot Wheels Epic Show",
+      "Praia da Armação do Itapocorói"
+    ],
+    "dica": "Confira o calendário do parque e a altura mínima das atrações antes de comprar ingressos.",
+    "epoca": "Prefira dias de funcionamento em maio ou setembro, fora de feriados.",
+    "roteiro": [
+      "Dedique o dia ao parque em Penha. Organize as atrações por área e reserve tempo para os espetáculos.",
+      "Passe a manhã na Praia da Armação do Itapocorói e almoce à beira-mar em Penha."
+    ],
+    "fonte": "https://www.betocarrero.com.br/"
+  },
+  {
+    "nome": "Capitólio",
+    "uf": "MG",
+    "regiao": "Sudeste",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Lago de Furnas",
+      "Mirante dos Cânions",
+      "Trilha do Sol"
+    ],
+    "dica": "Siga as orientações da Defesa Civil e dos condutores. Em caso de chuva forte, evite cânions e cachoeiras.",
+    "epoca": "Maio a setembro costuma ter menos chuva. Consulte as condições do lago antes da saída.",
+    "roteiro": [
+      "Veja os paredões do alto no Mirante dos Cânions e, com condições favoráveis, faça o passeio de lancha em Furnas.",
+      "Reserve o dia para as trilhas e piscinas naturais da Trilha do Sol."
+    ],
+    "fonte": "https://www.capitolio.mg.gov.br/"
+  },
+  {
+    "nome": "Búzios",
+    "uf": "RJ",
+    "regiao": "Sudeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Praia de Geribá",
+      "Orla Bardot",
+      "Rua das Pedras"
+    ],
+    "dica": "Para visitar Azeda e Azedinha a pé, parta da Praia dos Ossos com pouca bagagem.",
+    "epoca": "Abril e maio são boas escolhas para fugir do pico de verão.",
+    "roteiro": [
+      "Comece em Geribá e siga até a Ferradurinha para ver os costões de pedra.",
+      "Passe a manhã nas praias da Azeda e Azedinha. Volte pela Orla Bardot até a Rua das Pedras."
+    ],
+    "fonte": "https://www.turismo.rj.gov.br/cidades/armacao-dos-buzios/"
+  },
+  {
+    "nome": "Angra dos Reis",
+    "uf": "RJ",
+    "regiao": "Sudeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Ilhas Botinas",
+      "Ilha da Gipóia",
+      "Praia do Dentista"
+    ],
+    "dica": "Compare os pontos de embarque e as paradas do barco antes de reservar. Nem toda saída parte do centro.",
+    "epoca": "Abril a junho, com menos movimento na baía.",
+    "roteiro": [
+      "Conheça o centro histórico e caminhe até o cais de Santa Luzia para planejar a navegação.",
+      "Faça um circuito de barco pelas Botinas e pela Praia do Dentista, na Gipóia."
+    ],
+    "fonte": "https://visite.angra.rj.gov.br/"
+  },
+  {
+    "nome": "Ilha Grande",
+    "uf": "RJ",
+    "regiao": "Sudeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Vila do Abraão",
+      "Lopes Mendes",
+      "Lagoa Azul"
+    ],
+    "dica": "Confira a última travessia para o continente antes de definir a volta. Na vila, prefira mochila a mala de rodinhas.",
+    "epoca": "Abril a junho ou setembro e outubro para caminhar com temperaturas amenas.",
+    "roteiro": [
+      "Instale-se no Abraão e percorra o circuito da Praia Preta e do aqueduto.",
+      "Siga de barco até Pouso e complete a pé o trajeto até Lopes Mendes.",
+      "Saia cedo para conhecer a Lagoa Azul e as enseadas da face continental."
+    ],
+    "fonte": "https://visite.angra.rj.gov.br/"
+  },
+  {
+    "nome": "Paraty",
+    "uf": "RJ",
+    "regiao": "Sudeste",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Centro Histórico",
+      "Cais de Paraty",
+      "Trindade"
+    ],
+    "dica": "Leve calçado firme para o piso de pedra e observe a maré, que pode entrar nas ruas do centro.",
+    "epoca": "Maio a setembro favorece as caminhadas pelo centro e pelas trilhas.",
+    "roteiro": [
+      "Visite a Casa da Cultura, a Igreja de Santa Rita e o cais no fim da tarde.",
+      "Siga para Trindade e combine as praias do Meio e do Cachadaço."
+    ],
+    "fonte": "https://www.turismo.rj.gov.br/cidades/paraty/"
+  },
+  {
+    "nome": "Ubatuba",
+    "uf": "SP",
+    "regiao": "Sudeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Praia do Félix",
+      "Itamambuca",
+      "Projeto Tamar"
+    ],
+    "dica": "Escolha praias do mesmo trecho da costa em cada dia para evitar idas e voltas pela rodovia.",
+    "epoca": "Abril a junho costuma ter menos movimento e chuva que o verão.",
+    "roteiro": [
+      "Explore a costa norte entre Itamambuca e o Félix, respeitando a sinalização de banho.",
+      "Visite o Projeto Tamar no Itaguá e caminhe pela orla até o centro."
+    ],
+    "fonte": "https://www.ubatuba.sp.gov.br/"
+  },
+  {
+    "nome": "Ilhabela",
+    "uf": "SP",
+    "regiao": "Sudeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Praia do Curral",
+      "Vila",
+      "Castelhanos"
+    ],
+    "dica": "Use repelente contra borrachudos e confira a fila da balsa antes de sair de São Sebastião.",
+    "epoca": "Abril a junho para conhecer a ilha depois da alta temporada.",
+    "roteiro": [
+      "Desça a costa sul até a Praia do Curral. Volte para jantar nas ruas da Vila.",
+      "Reserve o dia para Castelhanos, com travessia em veículo autorizado ou passeio marítimo."
+    ],
+    "fonte": "https://www.ilhabela.sp.gov.br/"
+  },
+  {
+    "nome": "Florianópolis",
+    "uf": "SC",
+    "regiao": "Sul",
+    "tipo": "Praia",
+    "atracoes": [
+      "Lagoa da Conceição",
+      "Praia da Joaquina",
+      "Santo Antônio de Lisboa"
+    ],
+    "dica": "Agrupe os passeios por região da ilha. Cruzá-la várias vezes no mesmo dia consome boa parte do roteiro.",
+    "epoca": "Março e início de abril para aproveitar o mar depois das férias de verão.",
+    "roteiro": [
+      "Conheça as dunas da Joaquina e almoce junto à Lagoa da Conceição.",
+      "Explore as praias do norte e veja o pôr do sol na orla de Santo Antônio de Lisboa."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/florianopolis-pt/"
+  },
+  {
+    "nome": "Bombinhas",
+    "uf": "SC",
+    "regiao": "Sul",
+    "tipo": "Praia",
+    "atracoes": [
+      "Praia da Sepultura",
+      "Quatro Ilhas",
+      "Mariscal"
+    ],
+    "dica": "A Sepultura tem pouca faixa de areia. Chegue cedo e leve máscara para observar os peixes sem alimentá-los.",
+    "epoca": "Março para dias de praia com menos filas nos acessos.",
+    "roteiro": [
+      "Comece na Sepultura, contorne a orla até a Lagoinha e volte pelo centro.",
+      "Passe a manhã em Quatro Ilhas e conheça a longa faixa de areia de Mariscal."
+    ],
+    "fonte": "https://turismo.bombinhas.sc.gov.br/"
+  },
+  {
+    "nome": "Porto de Galinhas",
+    "uf": "PE",
+    "regiao": "Nordeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Piscinas naturais",
+      "Muro Alto",
+      "Pontal de Maracaípe"
+    ],
+    "dica": "Escolha a data das piscinas pela tábua de marés local. A baixa-mar muda de horário diariamente.",
+    "epoca": "Setembro a fevereiro costuma ter menos chuva no litoral de Pernambuco.",
+    "roteiro": [
+      "Na maré baixa, visite as piscinas com jangadeiros locais. Passe o restante do dia na vila.",
+      "Comece em Muro Alto e reserve o fim da tarde para o encontro do rio com o mar em Maracaípe."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/porto-de-galinhas-pt/"
+  },
+  {
+    "nome": "Maragogi",
+    "uf": "AL",
+    "regiao": "Nordeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Galés",
+      "Praia de Antunes",
+      "Barra Grande"
+    ],
+    "dica": "Confirme a saída às piscinas com operador autorizado. O nível da maré pode impedir o passeio.",
+    "epoca": "Outubro a janeiro tende a oferecer água mais transparente, dependendo do mar.",
+    "roteiro": [
+      "Organize o passeio às Galés em torno da baixa-mar e termine na orla de Maragogi.",
+      "Siga para o norte, alternando um banho em Barra Grande e uma caminhada em Antunes."
+    ],
+    "fonte": "https://www.maragogi.al.gov.br/"
+  },
+  {
+    "nome": "Praia dos Carneiros",
+    "uf": "PE",
+    "regiao": "Nordeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Capela de São Benedito",
+      "Rio Formoso",
+      "Praia de Tamandaré"
+    ],
+    "dica": "Confira os acessos públicos e o que cada estabelecimento inclui antes de pagar por uma estrutura de praia.",
+    "epoca": "Setembro a fevereiro, combinando a visita com a maré baixa.",
+    "roteiro": [
+      "Caminhe cedo até a capela e aproveite os bancos de areia quando a maré permitir.",
+      "Navegue pelo estuário do Rio Formoso e volte para almoçar em Tamandaré."
+    ],
+    "fonte": "https://www.tamandare.pe.gov.br/"
+  },
+  {
+    "nome": "Pipa",
+    "uf": "RN",
+    "regiao": "Nordeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Baía dos Golfinhos",
+      "Praia do Amor",
+      "Chapadão"
+    ],
+    "dica": "Só faça o percurso a pé para a Baía dos Golfinhos com janela de maré suficiente para a volta. Mantenha distância das falésias.",
+    "epoca": "Setembro a janeiro costuma ter dias mais secos.",
+    "roteiro": [
+      "Ajuste a ida à Baía dos Golfinhos à maré baixa e explore o centro de Pipa ao entardecer.",
+      "Observe a Praia do Amor a partir do Chapadão e siga para a Lagoa de Guaraíras no fim do dia."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/pipa-pt/"
+  },
+  {
+    "nome": "Jericoacoara",
+    "uf": "CE",
+    "regiao": "Nordeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Pedra Furada",
+      "Lagoa do Paraíso",
+      "Praia Principal"
+    ],
+    "dica": "Para chegar à vila pelas dunas, combine o transporte com um condutor local autorizado em Jijoca.",
+    "epoca": "Julho a dezembro tem menos chuva e ventos favoráveis aos esportes de vela.",
+    "roteiro": [
+      "Caminhe até a Pedra Furada pela rota indicada na vila e aproveite a Praia Principal no fim da tarde.",
+      "Explore a Lagoa do Paraíso e faça uma pausa para banho nas águas rasas."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/jericoacoara-pt/"
+  },
+  {
+    "nome": "Itacaré",
+    "uf": "BA",
+    "regiao": "Nordeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Prainha",
+      "Praia da Tiririca",
+      "Praia da Concha"
+    ],
+    "dica": "Para o acesso à Prainha pela mata, procure um guia local e leve água. A trilha pode ficar escorregadia.",
+    "epoca": "Setembro a novembro costuma ser menos movimentado, mas há chuva ao longo do ano.",
+    "roteiro": [
+      "Percorra a sequência de praias urbanas da Resende à Tiririca e termine na Ponta do Xaréu.",
+      "Siga pela mata até a Prainha e volte a tempo de aproveitar o final do dia na Concha."
+    ],
+    "fonte": "https://www.itacare.ba.gov.br/"
+  },
+  {
+    "nome": "Fernando de Noronha",
+    "uf": "PE",
+    "regiao": "Nordeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Baía do Sancho",
+      "Baía dos Porcos",
+      "Praia do Leão"
+    ],
+    "dica": "Verifique o ingresso do parque, a taxa de preservação e as trilhas que exigem agendamento antes de embarcar.",
+    "epoca": "Agosto a outubro costuma favorecer o mergulho no mar de dentro.",
+    "roteiro": [
+      "Visite os mirantes e a Baía do Sancho conforme os horários de acesso do parque.",
+      "Explore a Cacimba do Padre e a Baía dos Porcos na maré apropriada.",
+      "Veja o mar de fora na Praia do Leão e na Baía do Sueste, respeitando as áreas de acesso restrito."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/fernando-de-noronha-pt/"
+  },
+  {
+    "nome": "Bonito",
+    "uf": "MS",
+    "regiao": "Centro-Oeste",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Rio Sucuri",
+      "Gruta do Lago Azul",
+      "Balneário Municipal"
+    ],
+    "dica": "Agende as flutuações antes de viajar. Os grupos têm limite de visitantes e horários definidos.",
+    "epoca": "Maio a setembro costuma favorecer a visibilidade nos rios. No verão as cachoeiras ganham volume.",
+    "roteiro": [
+      "Comece pela Gruta do Lago Azul e passe a tarde no Balneário Municipal.",
+      "Separe a manhã para a flutuação no Rio Sucuri e termine com um passeio pela Praça da Liberdade."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/bonito-pt/"
+  },
+  {
+    "nome": "Foz do Iguaçu",
+    "uf": "PR",
+    "regiao": "Sul",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Cataratas do Iguaçu",
+      "Parque das Aves",
+      "Itaipu"
+    ],
+    "dica": "Combine as Cataratas e o Parque das Aves no mesmo dia. As entradas ficam próximas e Itaipu fica do outro lado da cidade.",
+    "epoca": "Abril e maio ou agosto e setembro para caminhadas com temperaturas mais amenas.",
+    "roteiro": [
+      "Entre cedo no parque nacional, percorra a passarela das Cataratas e conheça o Parque das Aves.",
+      "Faça a visita panorâmica a Itaipu e encerre no Marco das Três Fronteiras ao entardecer."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/foz-do-iguacu-pt/"
+  },
+  {
+    "nome": "Chapada dos Veadeiros",
+    "uf": "GO",
+    "regiao": "Centro-Oeste",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Saltos do Rio Preto",
+      "Vale da Lua",
+      "Cachoeira São Bento"
+    ],
+    "dica": "Use a Vila de São Jorge como base para o parque. Confirme a abertura das trilhas e leve água para o percurso inteiro.",
+    "epoca": "Maio a julho combina trilhas mais secas com cachoeiras ainda volumosas.",
+    "roteiro": [
+      "Reserve o dia para a trilha dos Saltos no parque nacional, saindo pela portaria de São Jorge.",
+      "Explore as formações rochosas do Vale da Lua e siga para a Cachoeira São Bento se o acesso estiver aberto."
+    ],
+    "fonte": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-veadeiros"
+  },
+  {
+    "nome": "Chapada Diamantina",
+    "uf": "BA",
+    "regiao": "Nordeste",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Morro do Pai Inácio",
+      "Ribeirão do Meio",
+      "Gruta da Lapa Doce"
+    ],
+    "dica": "Escolha Lençóis como base para este trecho. Para incluir o Vale do Pati, reserve vários dias extras com guia.",
+    "epoca": "Maio a setembro tende a facilitar as trilhas. A vazão das cachoeiras varia ao longo da seca.",
+    "roteiro": [
+      "Caminhe de Lençóis até o Ribeirão do Meio e volte para conhecer o casario do centro.",
+      "Conheça a Lapa Doce com guia e reserve o final da tarde para o Morro do Pai Inácio, atento ao horário de entrada."
+    ],
+    "fonte": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/caatinga/lista-de-ucs/parna-da-chapada-da-diamantina/informacoes-sobre-visitacao-parna-da-chapada-da-diamantina/informacoes-sobre-visitacao-parna-da-chapada-da-diamantina"
+  },
+  {
+    "nome": "Chapada dos Guimarães",
+    "uf": "MT",
+    "regiao": "Centro-Oeste",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Véu de Noiva",
+      "Circuito das Cachoeiras",
+      "Cidade de Pedra"
+    ],
+    "dica": "Consulte as exigências de agendamento e condução para cada circuito. Alguns acessos dependem de veículo adequado.",
+    "epoca": "Maio a julho costuma ser mais seco e antecede o calor intenso do fim do inverno.",
+    "roteiro": [
+      "Visite o mirante do Véu de Noiva e passe a tarde na praça central da cidade.",
+      "Faça o Circuito das Cachoeiras com condutor e leve lanche para as paradas.",
+      "Se as condições permitirem, siga com guia à Cidade de Pedra para ver os paredões de arenito."
+    ],
+    "fonte": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes"
+  },
+  {
+    "nome": "Jalapão",
+    "uf": "TO",
+    "regiao": "Norte",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Dunas do Jalapão",
+      "Fervedouro do Ceiça",
+      "Cachoeira do Formiga"
+    ],
+    "dica": "As estradas de areia tornam os percursos longos. Este trecho começa em Mateiros e termina em São Félix. Acrescente o traslado de Palmas.",
+    "epoca": "Maio a agosto oferece estradas geralmente mais secas e noites frescas.",
+    "roteiro": [
+      "Parta de Mateiros para as dunas e observe a mudança de cor da areia antes do anoitecer.",
+      "Combine o Fervedouro do Ceiça com um banho na Cachoeira do Formiga.",
+      "Continue até São Félix do Tocantins e visite o Fervedouro Bela Vista, respeitando o tempo de permanência."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/jalapao/"
+  },
+  {
+    "nome": "Lençóis Maranhenses",
+    "uf": "MA",
+    "regiao": "Nordeste",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Lagoa Azul",
+      "Lagoa Bonita",
+      "Rio Preguiças"
+    ],
+    "dica": "Em Barreirinhas, confirme com guias autorizados quais lagoas têm água. Os circuitos variam com a temporada.",
+    "epoca": "Junho a agosto costuma reunir lagoas cheias e menos chuva, conforme o volume de água de cada ano.",
+    "roteiro": [
+      "Faça o circuito da Lagoa Azul pela manhã e conheça a orla do Rio Preguiças no fim do dia.",
+      "Reserve a tarde para o circuito da Lagoa Bonita e veja o sol baixar sobre as dunas.",
+      "Siga pelo Rio Preguiças até Mandacaru e Caburé, com pausa para almoçar à beira do rio."
+    ],
+    "fonte": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante"
+  },
+  {
+    "nome": "Serra da Canastra",
+    "uf": "MG",
+    "regiao": "Sudeste",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Cachoeira Casca d'Anta",
+      "Nascente do Rio São Francisco",
+      "São Roque de Minas"
+    ],
+    "dica": "Os acessos às partes alta e baixa da Casca d'Anta são diferentes. Consulte as estradas e as portarias antes de sair.",
+    "epoca": "Maio a setembro costuma facilitar o trânsito nas estradas de terra.",
+    "roteiro": [
+      "Parta de São Roque de Minas para a nascente histórica do São Francisco e os mirantes da parte alta.",
+      "Visite a parte baixa da Casca d'Anta pela região de São José do Barreiro e agende uma prova de queijo canastra."
+    ],
+    "fonte": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-serra-da-canastra/informacoes-sobre-visitacao-parna-da-serra-da-canastra/informacoes-sobre-visitacao-parna-da-serra-da-canastra/"
+  },
+  {
+    "nome": "Pantanal",
+    "uf": "MT",
+    "regiao": "Centro-Oeste",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Transpantaneira",
+      "Poconé",
+      "Porto Jofre"
+    ],
+    "dica": "Para este roteiro no Pantanal Norte, contrate um condutor local. As pontes e a situação da estrada alteram o tempo de viagem.",
+    "epoca": "Julho a setembro favorece a observação de fauna perto dos rios na estação seca.",
+    "roteiro": [
+      "Parta de Poconé pela Transpantaneira e pare para observar as aves nos campos alagáveis.",
+      "Siga até Porto Jofre, com paradas para observar jacarés e capivaras a distância.",
+      "Saia cedo de barco pelo Rio Cuiabá com guia e reserve tempo para o retorno por terra."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/pantanal-pt/"
+  },
+  {
+    "nome": "Amazônia",
+    "uf": "AM",
+    "regiao": "Norte",
+    "tipo": "Natureza",
+    "atracoes": [
+      "Rio Negro",
+      "Arquipélago de Anavilhanas",
+      "Novo Airão"
+    ],
+    "dica": "Escolha um operador que respeite a distância dos animais e combine antes qualquer visita a comunidades.",
+    "epoca": "Na cheia, em geral de maio a julho, os passeios atravessam igapós. Na vazante, surgem praias de rio.",
+    "roteiro": [
+      "Saia de Manaus em direção a Novo Airão e conheça a produção artesanal da cidade.",
+      "Navegue entre as ilhas de Anavilhanas com condutor local, ajustando o percurso ao nível do Rio Negro.",
+      "Faça uma caminhada guiada em mata de terra firme e retorne a Manaus."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/manaus-pt/"
+  },
+  {
+    "nome": "Gramado",
+    "uf": "RS",
+    "regiao": "Sul",
+    "tipo": "Serra",
+    "atracoes": [
+      "Lago Negro",
+      "Rua Coberta",
+      "Mini Mundo"
+    ],
+    "dica": "Faça o centro a pé e separe um turno para o Lago Negro. Em períodos de eventos, reserve a hospedagem com antecedência.",
+    "epoca": "Junho a agosto para o frio da serra. Na primavera, os jardins ganham cor.",
+    "roteiro": [
+      "Comece pelo Mini Mundo, caminhe ao redor do Lago Negro e faça uma pausa em um café colonial.",
+      "Conheça a Praça das Etnias, a Igreja São Pedro e a Rua Coberta no ritmo de uma caminhada."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/gramado/"
+  },
+  {
+    "nome": "Canela",
+    "uf": "RS",
+    "regiao": "Sul",
+    "tipo": "Serra",
+    "atracoes": [
+      "Catedral de Pedra",
+      "Parque do Caracol",
+      "Bondinhos Aéreos"
+    ],
+    "dica": "O parque e os bondinhos têm acessos e ingressos distintos. Confira a visibilidade antes de subir.",
+    "epoca": "Outono para passear pelos parques e inverno para as noites frias no centro.",
+    "roteiro": [
+      "Explore o Parque do Caracol e veja a queda de outro ângulo nos bondinhos se o tempo estiver aberto.",
+      "Visite o Parque da Ferradura e volte ao centro para ver a Catedral de Pedra iluminada."
+    ],
+    "fonte": "https://www.canela.rs.gov.br/"
+  },
+  {
+    "nome": "Bento Gonçalves",
+    "uf": "RS",
+    "regiao": "Sul",
+    "tipo": "Serra",
+    "atracoes": [
+      "Vale dos Vinhedos",
+      "Caminhos de Pedra",
+      "Maria Fumaça"
+    ],
+    "dica": "Reserve um transfer para os dias de degustação. Agende a visita às vinícolas e confira o calendário do trem.",
+    "epoca": "Janeiro a março para acompanhar a vindima. No outono, os vinhedos mudam de cor.",
+    "roteiro": [
+      "Percorra o Vale dos Vinhedos com duas visitas agendadas e almoço entre elas.",
+      "Siga pelos Caminhos de Pedra para conhecer as casas de imigração e os produtores locais.",
+      "Se houver saída, embarque na Maria Fumaça pelo trecho entre Bento Gonçalves, Garibaldi e Carlos Barbosa."
+    ],
+    "fonte": "https://www.bentogoncalves.rs.gov.br/"
+  },
+  {
+    "nome": "Campos do Jordão",
+    "uf": "SP",
+    "regiao": "Sudeste",
+    "tipo": "Serra",
+    "atracoes": [
+      "Parque Capivari",
+      "Morro do Elefante",
+      "Horto Florestal"
+    ],
+    "dica": "Deixe o carro estacionado para conhecer Capivari a pé. Para trilhas no Horto, leve agasalho mesmo em dias claros.",
+    "epoca": "Maio e agosto oferecem noites frias fora do pico das férias de julho.",
+    "roteiro": [
+      "Comece em Capivari, suba ao Morro do Elefante e conheça as lojas de chocolate do bairro.",
+      "Faça uma das trilhas do Horto Florestal e termine com um almoço perto das araucárias."
+    ],
+    "fonte": "https://www.camposdojordao.sp.gov.br/"
+  },
+  {
+    "nome": "Monte Verde",
+    "uf": "MG",
+    "regiao": "Sudeste",
+    "tipo": "Serra",
+    "atracoes": [
+      "Pedra Redonda",
+      "Avenida Monte Verde",
+      "Parque Oschin"
+    ],
+    "dica": "Consulte a reserva de horário para a Pedra Redonda e escolha uma manhã de céu aberto para a subida.",
+    "epoca": "Maio a agosto para curtir noites frias e caminhadas com menos chuva.",
+    "roteiro": [
+      "Suba à Pedra Redonda e volte ao distrito para provar os queijos e chocolates da avenida principal.",
+      "Conheça as araucárias do Parque Oschin e passe a tarde nos cafés da vila."
+    ],
+    "fonte": "https://www.camanducaia.mg.gov.br/"
+  },
+  {
+    "nome": "Petrópolis",
+    "uf": "RJ",
+    "regiao": "Sudeste",
+    "tipo": "Serra",
+    "atracoes": [
+      "Museu Imperial",
+      "Catedral de São Pedro de Alcântara",
+      "Casa de Santos Dumont"
+    ],
+    "dica": "Verifique os dias de funcionamento dos museus antes de escolher a data. Boa parte do circuito histórico cabe a pé.",
+    "epoca": "Abril a agosto para tempo mais fresco e caminhadas pelo centro.",
+    "roteiro": [
+      "Visite o Museu Imperial e siga pela Avenida Koeler até a Catedral de São Pedro de Alcântara.",
+      "Explore a Casa de Santos Dumont, a Praça da Liberdade e o Palácio de Cristal."
+    ],
+    "fonte": "https://www.turismo.rj.gov.br/cidades/petropolis/"
+  },
+  {
+    "nome": "Teresópolis",
+    "uf": "RJ",
+    "regiao": "Sudeste",
+    "tipo": "Serra",
+    "atracoes": [
+      "Parque Nacional da Serra dos Órgãos",
+      "Mirante do Soberbo",
+      "Feirinha do Alto"
+    ],
+    "dica": "O Dedo de Deus aparece melhor sem neblina. Deixe a parada no Soberbo para o trecho mais aberto do dia.",
+    "epoca": "Maio a setembro para trilhas em tempo geralmente mais seco.",
+    "roteiro": [
+      "Passe pelo Mirante do Soberbo e percorra a Trilha Suspensa no parque nacional, se aberta.",
+      "Reserve a manhã de fim de semana para a Feirinha do Alto e visite a Granja Comary por fora."
+    ],
+    "fonte": "https://www.turismo.rj.gov.br/cidades/teresopolis/"
+  },
+  {
+    "nome": "Urubici",
+    "uf": "SC",
+    "regiao": "Sul",
+    "tipo": "Serra",
+    "atracoes": [
+      "Morro da Igreja",
+      "Pedra Furada",
+      "Cascata do Avencal"
+    ],
+    "dica": "O Morro da Igreja exige autorização prévia. Consulte o parque e verifique a previsão de neblina.",
+    "epoca": "Inverno para o frio da serra. No outono, as trilhas têm temperaturas mais amenas.",
+    "roteiro": [
+      "Conheça os mirantes da Cascata do Avencal e as inscrições rupestres próximas ao centro.",
+      "No horário autorizado, suba ao Morro da Igreja para ver a Pedra Furada e visite a Serra do Corvo Branco se a estrada estiver liberada."
+    ],
+    "fonte": "https://www.urubici.sc.gov.br/"
+  },
+  {
+    "nome": "Olímpia",
+    "uf": "SP",
+    "regiao": "Sudeste",
+    "tipo": "Família",
+    "atracoes": [
+      "Thermas dos Laranjais",
+      "Hot Beach",
+      "Museu de História e Folclore"
+    ],
+    "dica": "Escolha um parque por dia. Confira as regras de altura e se a hospedagem inclui acesso a algum deles.",
+    "epoca": "Abril a junho e agosto a setembro costumam ter menos filas fora dos feriados.",
+    "roteiro": [
+      "Dedique o dia às piscinas e aos toboáguas do Thermas dos Laranjais, intercalando pausas na sombra.",
+      "Aproveite a praia artificial do Hot Beach ou visite o museu de folclore para variar o passeio."
+    ],
+    "fonte": "https://www.termas.com.br/"
+  },
+  {
+    "nome": "Caldas Novas",
+    "uf": "GO",
+    "regiao": "Centro-Oeste",
+    "tipo": "Família",
+    "atracoes": [
+      "Parque Estadual da Serra de Caldas Novas",
+      "Lago Corumbá",
+      "Jardim Japonês"
+    ],
+    "dica": "Consulte quais piscinas termais estão incluídas na diária antes de comprar ingressos avulsos.",
+    "epoca": "Maio a agosto tem noites mais frescas para aproveitar as águas quentes.",
+    "roteiro": [
+      "Conheça o Jardim Japonês e passe a tarde nas piscinas termais da hospedagem ou de um clube.",
+      "Faça uma trilha liberada na Serra de Caldas pela manhã e vá à margem do Lago Corumbá à tarde."
+    ],
+    "fonte": "https://www.caldasnovas.go.gov.br/"
+  },
+  {
+    "nome": "Rio Quente",
+    "uf": "GO",
+    "regiao": "Centro-Oeste",
+    "tipo": "Família",
+    "atracoes": [
+      "Hot Park",
+      "Praia do Cerrado",
+      "Parque das Fontes"
+    ],
+    "dica": "O ingresso do Hot Park e o acesso ao Parque das Fontes têm condições diferentes. Verifique a categoria da reserva.",
+    "epoca": "Maio a agosto costuma ter pouca chuva e temperaturas agradáveis para os banhos.",
+    "roteiro": [
+      "Explore as piscinas e os brinquedos do Hot Park, reservando um turno para a Praia do Cerrado.",
+      "Se a reserva incluir o Parque das Fontes, aproveite as piscinas naturais. Outra opção é conhecer o comércio da Esplanada."
+    ],
+    "fonte": "https://www.rioquente.com.br/"
+  },
+  {
+    "nome": "Beach Park",
+    "uf": "CE",
+    "regiao": "Nordeste",
+    "tipo": "Família",
+    "atracoes": [
+      "Aqua Park",
+      "Praia de Porto das Dunas",
+      "Prainha de Aquiraz"
+    ],
+    "dica": "Confira o calendário de funcionamento e as restrições de altura no parque antes de escolher o dia da visita.",
+    "epoca": "Agosto a dezembro é o trecho mais seco do ano no litoral cearense.",
+    "roteiro": [
+      "Em Porto das Dunas, dedique o dia ao parque aquático com pausas para descanso entre as atrações.",
+      "Caminhe pela orla de Porto das Dunas e conheça o artesanato das rendeiras na Prainha de Aquiraz."
+    ],
+    "fonte": "https://beachpark.com.br/"
+  },
+  {
+    "nome": "Salvador",
+    "uf": "BA",
+    "regiao": "Nordeste",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Pelourinho",
+      "Mercado Modelo",
+      "Farol da Barra"
+    ],
+    "dica": "Separe a Cidade Alta e a Cidade Baixa da orla da Barra para reduzir deslocamentos. Leve calçado firme para as ladeiras.",
+    "epoca": "Setembro a novembro para explorar o centro antes do movimento do verão.",
+    "roteiro": [
+      "Comece no Pelourinho, atravesse o Terreiro de Jesus e desça ao Mercado Modelo pelo Elevador Lacerda, se em operação.",
+      "Visite o Museu Náutico no Farol da Barra, caminhe até o Porto da Barra e prove um acarajé."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/salvador-pt/"
+  },
+  {
+    "nome": "Recife",
+    "uf": "PE",
+    "regiao": "Nordeste",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Marco Zero",
+      "Paço do Frevo",
+      "Instituto Ricardo Brennand"
+    ],
+    "dica": "Separe a visita à Várzea do circuito do Recife Antigo e confira os dias de abertura dos museus.",
+    "epoca": "Setembro a fevereiro para menos chuva. No Carnaval, organize a hospedagem com antecedência.",
+    "roteiro": [
+      "Explore a Praça do Marco Zero, a Rua do Bom Jesus e o Paço do Frevo no Recife Antigo.",
+      "Reserve uma tarde para os jardins e acervos do Instituto Ricardo Brennand, na Várzea."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/recife/"
+  },
+  {
+    "nome": "Olinda",
+    "uf": "PE",
+    "regiao": "Nordeste",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Alto da Sé",
+      "Mosteiro de São Bento",
+      "Rua do Amparo"
+    ],
+    "dica": "Comece pelas partes mais altas nas horas frescas. Para as ladeiras de pedra, escolha um sapato aderente.",
+    "epoca": "Setembro a janeiro para passear a pé. No Carnaval, as ladeiras recebem os blocos de rua.",
+    "roteiro": [
+      "Suba ao Alto da Sé para ver Recife ao longe e prove uma tapioca nas barracas da praça.",
+      "Visite o Mosteiro de São Bento e percorra os ateliês da Rua do Amparo até o Largo do Amparo."
+    ],
+    "fonte": "https://www.olinda.pe.gov.br/"
+  },
+  {
+    "nome": "Ouro Preto",
+    "uf": "MG",
+    "regiao": "Sudeste",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Praça Tiradentes",
+      "Museu da Inconfidência",
+      "Igreja de São Francisco de Assis"
+    ],
+    "dica": "Verifique os horários das igrejas e dos museus. Programe pausas entre as subidas pelas ladeiras.",
+    "epoca": "Abril a setembro tende a facilitar as caminhadas em ruas de pedra.",
+    "roteiro": [
+      "Comece na Praça Tiradentes, visite o Museu da Inconfidência e desça até a feira de pedra-sabão.",
+      "Conheça a Igreja de São Francisco de Assis e escolha uma antiga mina aberta à visitação guiada."
+    ],
+    "fonte": "https://www.ouropreto.mg.gov.br/"
+  },
+  {
+    "nome": "Tiradentes",
+    "uf": "MG",
+    "regiao": "Sudeste",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Largo das Forras",
+      "Matriz de Santo Antônio",
+      "Chafariz de São José"
+    ],
+    "dica": "Consulte o calendário da Maria Fumaça antes de combinar Tiradentes com São João del-Rei.",
+    "epoca": "Maio a agosto para caminhar em dias secos e experimentar a cozinha mineira nas noites frescas.",
+    "roteiro": [
+      "Parta do Largo das Forras, percorra a Rua Direita e visite a Matriz de Santo Antônio.",
+      "Passe pelo Chafariz de São José e siga para os ateliês e as oficinas de cerâmica de Bichinho."
+    ],
+    "fonte": "https://www.tiradentes.mg.gov.br/"
+  },
+  {
+    "nome": "São Luís",
+    "uf": "MA",
+    "regiao": "Nordeste",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Praia Grande",
+      "Casa do Maranhão",
+      "Espigão Costeiro"
+    ],
+    "dica": "Use a Praia Grande como ponto de partida para ver os casarões de azulejos. Consulte os horários dos espaços culturais.",
+    "epoca": "Junho traz as festas de bumba meu boi. De agosto a novembro, costuma chover menos.",
+    "roteiro": [
+      "Percorra a Praia Grande, a Rua Portugal e a Casa do Maranhão para conhecer as tradições do bumba meu boi.",
+      "Prove arroz de cuxá, passe pelo centro histórico e veja o pôr do sol no Espigão Costeiro."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/sao-luis/"
+  },
+  {
+    "nome": "Belém",
+    "uf": "PA",
+    "regiao": "Norte",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Ver-o-Peso",
+      "Forte do Presépio",
+      "Mangal das Garças"
+    ],
+    "dica": "Vá cedo ao mercado para acompanhar a chegada dos produtos e faça uma pausa para provar sucos de frutas locais.",
+    "epoca": "Julho a novembro costuma ter menos chuva. Em outubro, o Círio de Nazaré muda a circulação pela cidade.",
+    "roteiro": [
+      "Comece no Ver-o-Peso e caminhe até o Forte do Presépio e a Catedral da Sé.",
+      "Visite o Mangal das Garças, prove um tacacá e termine o dia na Estação das Docas."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/belem-pt/"
+  },
+  {
+    "nome": "Manaus",
+    "uf": "AM",
+    "regiao": "Norte",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Teatro Amazonas",
+      "Mercado Adolpho Lisboa",
+      "Encontro das Águas"
+    ],
+    "dica": "Confira as visitas guiadas ao teatro. Para o passeio fluvial, escolha uma embarcação regularizada com coletes para todos.",
+    "epoca": "Junho e julho para a paisagem de cheia. A partir de agosto, a vazante transforma as margens.",
+    "roteiro": [
+      "Faça a visita ao Teatro Amazonas e conheça as bancas do Mercado Adolpho Lisboa, perto do porto.",
+      "Veja de barco o encontro dos rios Negro e Solimões e retorne para jantar no Largo de São Sebastião."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/manaus-pt/"
+  },
+  {
+    "nome": "Rio de Janeiro",
+    "uf": "RJ",
+    "regiao": "Sudeste",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Cristo Redentor",
+      "Pão de Açúcar",
+      "Museu do Amanhã"
+    ],
+    "dica": "Se o Corcovado amanhecer encoberto, use a manhã para visitar o centro e deixe os mirantes para um dia aberto.",
+    "epoca": "Abril a junho e setembro a outubro para dias menos quentes na orla.",
+    "roteiro": [
+      "Suba ao Cristo Redentor e desça para caminhar pelo Jardim Botânico ou pela Lagoa Rodrigo de Freitas.",
+      "Conheça a Urca e suba ao Pão de Açúcar antes do entardecer.",
+      "Explore a Praça Mauá e o Museu do Amanhã. Siga para a Pequena África em um percurso guiado."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/rio-de-janeiro-pt/"
+  },
+  {
+    "nome": "São Paulo",
+    "uf": "SP",
+    "regiao": "Sudeste",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Avenida Paulista",
+      "Pinacoteca",
+      "Parque Ibirapuera"
+    ],
+    "dica": "Organize o roteiro por estações de metrô e confira os dias de abertura da Pinacoteca e do MASP.",
+    "epoca": "Abril a setembro costuma ter menos pancadas de chuva no fim da tarde.",
+    "roteiro": [
+      "Caminhe pela Avenida Paulista entre a Japan House e o MASP, com uma pausa no Parque Trianon.",
+      "Conheça a Pinacoteca e o Museu da Língua Portuguesa na região da Luz.",
+      "Comece pelo Parque Ibirapuera e explore as ruas e restaurantes da Liberdade."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/sao-paulo/"
+  },
+  {
+    "nome": "Brasília",
+    "uf": "DF",
+    "regiao": "Centro-Oeste",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Congresso Nacional",
+      "Catedral Metropolitana",
+      "Pontão do Lago Sul"
+    ],
+    "dica": "As distâncias na Esplanada parecem menores do que são. Confirme as visitas aos palácios e programe o transporte entre os pontos.",
+    "epoca": "Maio a julho para céu aberto antes do período de umidade mais baixa.",
+    "roteiro": [
+      "Visite a Catedral e siga pelo Eixo Monumental até o Congresso e a Praça dos Três Poderes.",
+      "Conheça a Igrejinha da 308 Sul, passe pela superquadra e termine no Pontão às margens do Lago Paranoá."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/brasilia/"
+  },
+  {
+    "nome": "Fortaleza",
+    "uf": "CE",
+    "regiao": "Nordeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Praia do Futuro",
+      "Mercado Central",
+      "Centro Dragão do Mar"
+    ],
+    "dica": "A Praia do Futuro e a Beira-Mar ficam em trechos diferentes. Reserve uma manhã só para as barracas da praia.",
+    "epoca": "Agosto a dezembro costuma trazer tempo firme e ventos constantes.",
+    "roteiro": [
+      "Passe a manhã na Praia do Futuro e conheça a feirinha da Beira-Mar ao anoitecer.",
+      "Procure artesanato no Mercado Central, visite o Dragão do Mar e caminhe pela Praia de Iracema."
+    ],
+    "fonte": "https://www.visitbrasil.com/location/fortaleza/"
+  },
+  {
+    "nome": "Maceió",
+    "uf": "AL",
+    "regiao": "Nordeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Pajuçara",
+      "Ponta Verde",
+      "Praia de Ipioca"
+    ],
+    "dica": "Consulte a tábua de marés para a saída das jangadas de Pajuçara e confirme o horário com os jangadeiros.",
+    "epoca": "Outubro a janeiro para dias mais secos e maior chance de água clara.",
+    "roteiro": [
+      "Navegue até as piscinas de Pajuçara em condições favoráveis e percorra a orla até Ponta Verde.",
+      "Siga para o litoral norte e reserve o dia para banho e almoço na Praia de Ipioca."
+    ],
+    "fonte": "https://www.visitbrasil.com/pt/location/maceio/"
+  },
+  {
+    "nome": "Curitiba",
+    "uf": "PR",
+    "regiao": "Sul",
+    "tipo": "Cultura",
+    "atracoes": [
+      "Jardim Botânico",
+      "Museu Oscar Niemeyer",
+      "Parque Tanguá"
+    ],
+    "dica": "Confira os horários da estufa e das exposições. Leve uma camada extra de roupa para o fim da tarde.",
+    "epoca": "Setembro a novembro para ver os jardins floridos, com possibilidade de chuva.",
+    "roteiro": [
+      "Conheça os jardins e a estufa do Jardim Botânico. Depois, explore o centro histórico e o Largo da Ordem.",
+      "Passe pelo Museu Oscar Niemeyer e aproveite a luz do entardecer no mirante do Parque Tanguá."
+    ],
+    "fonte": "https://turismo.curitiba.pr.gov.br/"
+  },
+  {
+    "nome": "Alter do Chão",
+    "uf": "PA",
+    "regiao": "Norte",
+    "tipo": "Praia",
+    "atracoes": [
+      "Ilha do Amor",
+      "Lago Verde",
+      "Ponta do Cururu"
+    ],
+    "dica": "Consulte o nível do Tapajós antes de definir a viagem. A faixa de areia da Ilha do Amor muda ao longo do ano.",
+    "epoca": "Setembro a novembro costuma ser a temporada de praias de rio durante a vazante.",
+    "roteiro": [
+      "Saia da orla da vila até a Ilha do Amor conforme o nível do rio e conheça o Lago Verde de canoa.",
+      "Faça um passeio pelo Tapajós com barqueiro local e acompanhe o pôr do sol na Ponta do Cururu."
+    ],
+    "fonte": "https://santarem.pa.gov.br/"
+  },
+  {
+    "nome": "João Pessoa",
+    "uf": "PB",
+    "regiao": "Nordeste",
+    "tipo": "Praia",
+    "atracoes": [
+      "Praia de Tambaú",
+      "Cabo Branco",
+      "Centro Histórico"
+    ],
+    "dica": "A saída para as piscinas naturais depende da maré. Confirme o ponto de encontro na orla antes de sair.",
+    "epoca": "Setembro a janeiro tende a ter menos chuva e mar mais claro.",
+    "roteiro": [
+      "Caminhe de Tambaú até Cabo Branco nas primeiras horas do dia e visite a região do farol.",
+      "Conheça o Centro Cultural São Francisco, passe pela Praça Antenor Navarro e siga para a Praia do Jacaré, em Cabedelo, ao entardecer."
+    ],
+    "fonte": "https://turismo.joaopessoa.pb.gov.br/"
+  }
+]
