@@ -15,7 +15,7 @@ npm run studio
 npm run render
 ```
 
-O vídeo sem trilha é salvo em `out/LCTrip-vinheta.mp4`. Para gerar o MP4 final com a assinatura sonora original, disponibilize o WAV em `public/audio/LCTrip-vinheta.wav` e rode, a partir da raiz do repositório:
+O vídeo sem trilha é salvo em `out/LCTrip-vinheta.mp4`. O WAV original já está incluído em `public/audio/LCTrip-vinheta.wav`. Para gerar o MP4 final com a assinatura sonora, rode, a partir da raiz do repositório:
 
 ```bash
 python3 scripts/mixar_vinheta.py \
@@ -23,3 +23,5 @@ python3 scripts/mixar_vinheta.py \
   video/public/audio/LCTrip-vinheta.wav \
   video/out/LCTrip-vinheta-final.mp4
 ```
+
+O MP4 final entregue foi renderizado em 1920 × 1080, com H.264 e áudio AAC; ele tem 11 segundos.

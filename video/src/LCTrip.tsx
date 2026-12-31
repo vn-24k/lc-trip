@@ -18,13 +18,6 @@ const cenas = [
 export const LCTrip: React.FC = () => {
   const frame = useCurrentFrame()
   const {fps} = useVideoConfig()
-  const indice = Math.min(cenas.length - 1, Math.floor(frame / 75))
-  const local = frame - indice * 75
-  const opacidadeCena = interpolate(local, [0, 12, 62, 74], [0, 1, 1, 0], {
-    extrapolateLeft: 'clamp',
-    extrapolateRight: 'clamp',
-  })
-  const escalaCena = 1.02 + local * 0.0012
   const entradaLogo = spring({
     frame: frame - 218,
     fps,
@@ -44,48 +37,64 @@ export const LCTrip: React.FC = () => {
         overflow: 'hidden',
       }}
     >
-      {frame < 225 && (
-        <AbsoluteFill style={{opacity: opacidadeCena}}>
-          <Img
-            src={staticFile(`fotos/${cenas[indice].foto}`)}
-            style={{
-              width: '100%',
-              height: '100%',
-              objectFit: 'cover',
-              transform: `scale(${escalaCena})`,
-            }}
-          />
-          <AbsoluteFill
-            style={{
-              background: 'linear-gradient(90deg,rgba(0,39,40,.72),transparent 90%)',
-              justifyContent: 'center',
-              padding: '0 10%',
-            }}
-          >
-            <span
+      {cenas.map((cena, indice) => {
+        const inicio = indice * 75
+        const faixa =
+          indice === 0
+            ? [inicio, inicio + 63, inicio + 75]
+            : [inicio - 12, inicio, inicio + 63, inicio + 75]
+        const opacidade = interpolate(
+          frame,
+          faixa,
+          indice === 0 ? [1, 1, 0] : [0, 1, 1, 0],
+          {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'},
+        )
+        const quadroLocal = Math.max(0, Math.min(75, frame - inicio))
+        const escala = 1.02 + quadroLocal * 0.0012
+
+        return (
+          <AbsoluteFill key={cena.foto} style={{opacity: opacidade}}>
+            <Img
+              src={staticFile(`fotos/${cena.foto}`)}
               style={{
-                color: '#ffdb9a',
-                fontSize: 24,
-                fontWeight: 700,
-                letterSpacing: 8,
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                transform: `scale(${escala})`,
+              }}
+            />
+            <AbsoluteFill
+              style={{
+                background: 'linear-gradient(90deg,rgba(0,39,40,.72),transparent 90%)',
+                justifyContent: 'center',
+                padding: '0 10%',
               }}
             >
-              VIAGENS PELO BRASIL
-            </span>
-            <h1
-              style={{
-                fontFamily: 'Georgia, serif',
-                fontSize: 80,
-                fontWeight: 400,
-                letterSpacing: -2,
-                maxWidth: 1000,
-              }}
-            >
-              {cenas[indice].chamada}
-            </h1>
+              <span
+                style={{
+                  color: '#ffdb9a',
+                  fontSize: 24,
+                  fontWeight: 700,
+                  letterSpacing: 8,
+                }}
+              >
+                VIAGENS PELO BRASIL
+              </span>
+              <h1
+                style={{
+                  fontFamily: 'Georgia, serif',
+                  fontSize: 80,
+                  fontWeight: 400,
+                  letterSpacing: -2,
+                  maxWidth: 1000,
+                }}
+              >
+                {cena.chamada}
+              </h1>
+            </AbsoluteFill>
           </AbsoluteFill>
-        </AbsoluteFill>
-      )}
+        )
+      })}
       {frame >= 215 && (
         <AbsoluteFill
           style={{
