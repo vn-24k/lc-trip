@@ -1,5 +1,5 @@
 'use client'
-import {useState,useEffect} from 'react'
+import {useState,useEffect,useRef} from 'react'
 import {MapPin,Map,Compass,Search,ChevronLeft,ChevronRight,ChevronDown,Sun,Palmtree,Mountain,Trees,Landmark,FerrisWheel} from 'lucide-react'
 import {Header,Footer,Favorito,useSalvos} from './comum'
 const clean=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
@@ -12,8 +12,10 @@ const colecoes=[
  {titulo:'Cidades para sentir a história',tipo:'Cultura',lugares:['Ouro Preto','Paraty','Olinda','São Luís','Tiradentes','Salvador']}
 ]
 function SearchFilter({buscar,reset}){
+ const buscaRef=useRef(null)
+ useEffect(()=>{function atalho(e){if(e.key==='/'&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName)&&!document.activeElement?.isContentEditable){e.preventDefault();buscaRef.current?.focus()}}window.addEventListener('keydown',atalho);return()=>window.removeEventListener('keydown',atalho)},[])
  return <form className="search-filter-inner" key={reset} onSubmit={e=>{e.preventDefault();buscar(Object.fromEntries(new FormData(e.target)))}}>
- <label className="filter-item"><MapPin/><span>Destino<input type="search" name="q" placeholder="Para onde você quer ir?"/></span></label>
+ <label className="filter-item uiv_scoped_trip-search"><MapPin/><span>Destino<span className="trip-search-control"><input ref={buscaRef} type="search" name="q" aria-keyshortcuts="/" placeholder="Para onde você quer ir?"/><kbd aria-hidden="true">/</kbd></span></span></label>
  {[[Map,'Região','regiao',['Norte','Nordeste','Centro-Oeste','Sudeste','Sul'],'Todo o Brasil'],[Compass,'Experiência','tipo',tipos,'Todas as experiências']].map(([Icon,t,k,valores,placeholder])=><label key={k} className="filter-item"><Icon/><span>{t}<select name={k}><option value="">{placeholder}</option>{valores.map(n=><option key={n}>{n}</option>)}</select></span><ChevronDown size={16}/></label>)}
  <button className="cta"><Search size={20}/>Buscar</button></form>
 }
